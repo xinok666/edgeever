@@ -15,7 +15,7 @@ import {
   tableFallbackMarkdown,
   type TiptapDoc,
   type DiagramKind,
-} from "@edgeever/shared/mobile-native";
+} from "@edgeever/shared";
 
 export const getMobileVisualDiagramKind = (contentMarkdown: string): DiagramKind | null =>
   parseDiagramDocument(contentMarkdown)?.kind ?? null;

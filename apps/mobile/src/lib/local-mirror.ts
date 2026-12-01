@@ -1,4 +1,4 @@
-import type { createMobileEdgeEverClient, ListMemosResponse, MemoFilterMode, MemoSortMode } from "@edgeever/client/mobile";
+import type { createEdgeEverClient, ListMemosResponse, MemoFilterMode, MemoSortMode } from "@edgeever/client";
 import {
   hasSyncStateReset,
   isSyncMetadataInitialized,
@@ -7,7 +7,7 @@ import {
   type MemoSummary,
   type Notebook,
   type TagSummary,
-} from "@edgeever/shared/mobile-native";
+} from "@edgeever/shared";
 import * as SQLite from "expo-sqlite";
 import { serializeMobileDatabaseWrites } from "./mobile-database-access";
 import { filterLocalMemosByExactTag, summarizeMobileTags } from "./mobile-tags";
@@ -258,7 +258,7 @@ export const replaceLocalMemoId = async (scope: string, temporaryId: string, mem
 };
 
 export const syncMobileLocalMirror = async (
-  client: ReturnType<typeof createMobileEdgeEverClient>,
+  client: ReturnType<typeof createEdgeEverClient>,
   scope: string,
   options: MobileLocalMirrorSyncOptions = {}
 ) => {
@@ -274,7 +274,7 @@ export const syncMobileLocalMirror = async (
 };
 
 const performMobileLocalMirrorSync = async (
-  client: ReturnType<typeof createMobileEdgeEverClient>,
+  client: ReturnType<typeof createEdgeEverClient>,
   scope: string,
   options: MobileLocalMirrorSyncOptions = {}
 ) => {

@@ -4,7 +4,7 @@ import {
   type AiStreamEvent,
   type AiTargetLanguage,
   type AiTone,
-} from "@edgeever/shared/mobile-native";
+} from "@edgeever/shared";
 
 export type MobileSelectionAiRequest = {
   requestId: string;

@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { ApiRequestError } from "@edgeever/client/mobile";
+import { ApiRequestError } from "@edgeever/client";
 import { useQuery } from "@tanstack/react-query";
 import {
   AI_TARGET_LANGUAGES,
@@ -17,7 +17,7 @@ import {
   type AiTargetLanguage,
   type AiTone,
   type MemoDetail,
-} from "@edgeever/shared/mobile-native";
+} from "@edgeever/shared";
 import {
   aiDraftIncompleteReason,
   failAiDraftCompletion,

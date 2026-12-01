@@ -6,7 +6,6 @@ import {
   getDiagramSummary,
   getInfographicSummary,
   getPosterSummary,
-  getWhiteboardSummary,
   getTableSummary,
   type MemoSummary,
 } from "@edgeever/shared";
@@ -25,7 +24,6 @@ export type MemoSummaryRow = {
   excerpt: string;
   content_text?: string | null;
   is_poster?: number;
-  is_whiteboard?: number;
   shared_table_count?: number | null;
   content_markdown?: string | null;
   tags_json: string;
@@ -95,8 +93,6 @@ export const mapMemoSummary = (row: MemoSummaryRow): MemoSummary => ({
   ...getInfographicSummary(row.content_markdown),
   ...getPosterSummary(row.content_markdown),
   ...(row.is_poster !== undefined ? { poster: Boolean(row.is_poster) } : {}),
-  ...getWhiteboardSummary(row.content_markdown),
-  ...(row.is_whiteboard !== undefined ? { whiteboard: Boolean(row.is_whiteboard) } : {}),
   ...memoTableSummary(row),
   tags: parseJsonArray(row.tags_json),
   isPinned: Boolean(row.is_pinned),

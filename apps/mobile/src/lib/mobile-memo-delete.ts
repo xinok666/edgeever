@@ -1,9 +1,9 @@
-import type { createMobileEdgeEverClient } from "@edgeever/client/mobile";
+import type { createEdgeEverClient } from "@edgeever/client";
 import { clearMobileMemoDraft } from "./mobile-drafts";
 import { deleteLocalMemo, resolveLocalMemo, softDeleteLocalMemo, upsertLocalMemo } from "./local-mirror";
 import { cancelMobileMemoQueueItems, listMobileSyncQueueItems } from "./sync-queue";
 
-type MobileClient = ReturnType<typeof createMobileEdgeEverClient>;
+type MobileClient = ReturnType<typeof createEdgeEverClient>;
 
 const isLocalTemporaryId = (memoId: string) => memoId.startsWith("local:");
 

@@ -5,7 +5,7 @@ import {
   serializeAiAssistantLastActionStore,
   type AiAssistantLastActionPreference,
   type AiAssistantLastActionScope,
-} from "@edgeever/shared/mobile-native";
+} from "@edgeever/shared";
 
 const MEMO_LIST_DENSITY_KEY = "edgeever.mobile.memoListDensity";
 const IMAGE_COMPRESSION_KEY = "edgeever.mobile.imageCompressionEnabled";

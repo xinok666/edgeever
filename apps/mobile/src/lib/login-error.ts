@@ -1,4 +1,4 @@
-import { ApiRequestError } from "@edgeever/client/mobile";
+import { ApiRequestError } from "@edgeever/client";
 import { translateMobileText, getMobileCatalog, formatMobileCopy, type MobileLocale } from "./mobile-locale";
 
 export type MobileLoginLocale = MobileLocale;

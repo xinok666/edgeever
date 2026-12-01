@@ -1,4 +1,4 @@
-import { renderTemplateTitle, type MemoTemplate, type RenderTemplateTitleOptions } from "@edgeever/shared/mobile-native";
+import { renderTemplateTitle, type MemoTemplate, type RenderTemplateTitleOptions } from "@edgeever/shared";
 import type { MemoTemplateGalleryEntry } from "@edgeever/shared/memo-template-gallery";
 
 export type MobileCreateMemoSeed = {
